@@ -125,6 +125,22 @@ with the key rate. For household demand funds the stable share is 87%, and since
 rate, all of it is core. For corporate funds the stable share is 73%, but with long-run pass-through of 0.32 the core is
 only 49%, since $0.73 \times (1 - 0.32) = 0.49$.
 
+### A single bank's core is far smaller than the system's (updated December 2026)
+
+Running the same calculation bank by bank gives a very different picture. The bank-level model is simpler: an AR(1)
+process for the monthly growth of the log of hryvnia demand funds, jumps defined as residuals beyond
+$4 \cdot 1.4826 \cdot \mathrm{MAD}$, their frequency and sizes drawn from the bank's own history, 4,000 paths over
+12 months, and at least 30 months of data required. The median stable share is only **35%** for household funds
+(71 banks) and **22%** for corporate funds (77 banks).
+
+{{img master/figures/en/franchise_FR5.png | Stable share of hryvnia demand funds for individual banks and for the system, August 2026, % | Source: author's calculations based on NBU data.}}
+
+The reason is diversification. An outflow from one bank is often an inflow to another, so the system total is more
+stable than any of its parts. Balance-weighted bank cores are 85% for households and 37% for firms: large banks are more
+stable than small ones, but even there corporate funds reprice noticeably. For a single bank's interest rate risk, the
+system core overstates stability; how this changes the economic value of equity is shown in
+[post 4]({{site}}/posts/master-repricing.html).
+
 ## Distribution of the change in NII
 
 Simulating rates and volumes jointly and recomputing interest income and expense for each item gives the distribution of

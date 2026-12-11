@@ -133,6 +133,49 @@ On the high-rate plateau the spread of CD yields over the cost of deposits reach
 
 {{img master/figures/en/D4b_franchise_vs_nii.png | Deposit franchise income and net interest income of the banking system | Source: author's calculations based on NBU data.}}
 
+## What the franchise is worth and what in it is notional (updated December 2026)
+
+In the thesis, franchise income is computed separately for four core products: demand and term deposits of firms
+(account groups 260 and 261) and of households (262 and 263). Repo with clients, funds of non-bank financial
+institutions and budget funds are excluded. The product rate is implicit: net interest expense (debit minus credit on
+the 70xx account) over the average balance, annualised. The benchmark is the monthly average policy rate $i_t$:
+
+\begin{equation}
+\mathrm{FR}_t \;=\; \sum_{j=1}^{4} \bigl(i_t - \co{r_{jt}}\bigr)\,\bar L_{jt} \;=\; \bigl(i_t - \co{c_t}\bigr)\cdot D_t .
+\label{eq:franchise4}
+\end{equation}
+
+In August 2026 the four products held an average balance of UAH 3,180 bn at an average rate of 4.95%. With a 15.5%
+policy rate the spread was 10.55 pp and franchise income **UAH 335.5 bn** a year. Demand funds account for UAH 281 bn
+(84%). The most valuable liability is household demand funds: at a rate of 0.56%, the bank saves 14.9 kopiykas a year
+on every hryvnia of balance.
+
+Table: Franchise income by product and currency, August 2026, UAH bn a year
+
+| Product | Average balance | Rate, % | Income: all currencies | Income: hryvnia | Income: FX |
+|---|---:|---:|---:|---:|---:|
+| Firms, demand | 1,313 | 5.81 | 127.2 | 76.2 | 50.2 |
+| Firms, term | 338 | 8.20 | 24.7 | 11.7 | 13.0 |
+| Households, demand | 1,028 | 0.56 | 153.6 | 97.6 | 56.0 |
+| Households, term | 500 | 9.50 | 30.0 | 8.0 | 22.1 |
+| **Total** | **3,180** | 4.95 | **335.5** | **193.4** | **141.2** |
+
+This number needs care. FX deposits are compared here with the **hryvnia** policy rate, and a bank cannot place FX at
+that rate. So UAH 141 bn (42%) is a notional saving. A more defensible estimate counts the hryvnia franchise only:
+**UAH 193.4 bn, or 63% of the system's 12-month average NII**, rather than 109%. A ratio above one is not an error: the
+franchise is a saving relative to funding at the policy rate, not a part of profit.
+
+{{img master/figures/en/franchise_FR1.png | Franchise income on hryvnia and FX deposits and the system's 12-month average NII, UAH bn a year | Source: author's calculations based on NBU data.}}
+
+Where did the growth come from? Between December 2021 and August 2026 franchise income rose by UAH 245.5 bn. An exact
+midpoint decomposition gives UAH 155.0 bn from **volume** and UAH 90.5 bn from a wider spread. The franchise grew mainly
+because of the wartime inflow of cheap current-account funds: corporate demand funds rose from 582 to 1,313 UAH bn,
+household demand funds from 398 to 1,028 UAH bn. In 2020, after the policy rate fell to 6%, the hryvnia part briefly
+turned negative, because the rate on the portfolio of term deposits was still above the policy rate.
+
+Two simplifications remain, and both would lower the estimate: non-interest required reserves
+([post 6]({{site}}/posts/master-hidden-cost.html)) and the operating cost of servicing accounts.
+
 ## Who funds more cheaply and why
 
 State-owned and foreign banks have a lower average cost of deposits than private banks. There are two possible

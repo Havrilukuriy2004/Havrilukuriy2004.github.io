@@ -161,18 +161,20 @@ deposit franchise**, and not on long-dated assets.
 
 ## Economic value of equity
 
-For EVE the key assumption is the maturity at which demand funds are effectively raised. The behavioural approach spreads
-the stable core of demand funds over maturities according to the estimated persistence of balances
-([post 5]({{site}}/posts/master-ou-montecarlo.html)). The stable core is about 87% of household funds and up to 49% of
-corporate funds. The change in EVE under a shock $\Delta y$ is the difference in present values of cash flows.
+For EVE the key assumption is the maturity at which demand funds are effectively raised. On a contractual basis their
+duration is zero. The behavioural approach gives them the effective duration of the deposit franchise,
+$D(i) = 1/(i+\delta) - \beta(i)/\bigl(r(i)+\delta\bigr)$, where $\delta = 20\%$ is annual run-off, $\beta(i)$ is
+pass-through and $r(i)$ is the product rate. At a 15.5% policy rate this is about 2.8 years for household funds and
+2.4 years for corporate funds. The change in EVE under a shock $\Delta y$ is the difference in present values of cash
+flows.
 
 \begin{equation}
 \Delta \mathrm{EVE} \;=\; \sum_{\tau} \frac{\mathrm{CF}^{A}_{\tau} - \cg{\mathrm{CF}^{L}_{\tau}}}{\bigl(1 + y_\tau + \co{\Delta y}\bigr)^{\tau}} \;-\; \sum_{\tau} \frac{\mathrm{CF}^{A}_{\tau} - \cg{\mathrm{CF}^{L}_{\tau}}}{\bigl(1 + y_\tau\bigr)^{\tau}} .
 \label{eq:deve}
 \end{equation}
 
-$\cg{\mathrm{CF}^{L}_{\tau}}$ depends on how the stable core of demand funds is spread over maturities. The longer the
-behavioural maturity of liabilities, the more they gain from rising rates.
+$\cg{\mathrm{CF}^{L}_{\tau}}$ depends on the maturity assigned to demand funds. The longer the behavioural maturity of
+liabilities, the more they gain from rising rates.
 
 Table: Comparison of system ΔEVE at +200 bp, August 2026
 
@@ -186,6 +188,31 @@ Table: Comparison of system ΔEVE at +200 bp, August 2026
 At +200 bp the contractual approach shows a loss of **12.2%** of capital and 17 banks beyond the Basel IRRBB outlier
 threshold of 15% of Tier 1. The behavioural approach shows an EVE **gain** of 12.6% and no bank beyond the threshold.
 Negative ΔEVE appears at 56 banks on the contractual basis and at only 9 on the behavioural basis.
+
+### How much the result depends on the stable core (updated December 2026)
+
+In the thesis calculation the behavioural duration is applied to the **whole** demand balance. The stable core from
+[post 5]({{site}}/posts/master-ou-montecarlo.html) (87% of household and 49% of corporate funds for the system) does not
+enter this step. So +12.6% of capital is an **upper bound**. If only the core gets the duration and the rest of demand
+funds stays overnight, the result is noticeably smaller.
+
+{{img master/figures/en/franchise_FR4.png | System ΔEVE under +200 bp depending on which part of demand funds gets the behavioural duration, August 2026, % of capital | Source: author's calculations based on NBU data; the stable-share and core variants are the author's recalculation after the thesis was completed.}}
+
+Table: ΔEVE at +200 bp under different assumptions on demand funds, August 2026
+
+| Variant | Share with duration, households / firms | System ΔEVE, % of capital | Banks with negative ΔEVE | Banks losing more than 15% of Tier 1 |
+|---|---:|---:|---:|---:|
+| Contractual | 0% / 0% | −12.2 | 56 | 17 |
+| Behavioural, whole balance (as in the thesis) | 100% / 100% | +12.6 | 9 | 0 |
+| System stable share only | 87% / 73% | +7.4 | 12 | 0 |
+| System core | 87% / 49% | +4.2 | 22 | 1 |
+| Bank-level cores | 85% / 37% (weighted) | +2.5 | 36 | 3 |
+
+For the system the sign is robust: for every core variant and run-off up to 30% a year, ΔEVE under rising rates is
+non-negative (from +0.7% to +10.4% of capital with the system core for $\delta$ from 30% to 10%). For individual banks
+the picture differs. A single bank's stable share is far below the system's (median 35% for households and 22% for
+firms), and with bank-level cores 36 of 59 banks have a negative ΔEVE. The conclusion that the system gains from higher
+rates holds; the conclusion that no bank carries EVE risk does not.
 
 ## Scenarios: the main threat is falling rates
 

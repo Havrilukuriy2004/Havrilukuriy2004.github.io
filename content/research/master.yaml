@@ -17,7 +17,7 @@ meta:
   - k: {uk: "Заклад", en: "Institution"}
     v: {uk: "Одеський національний економічний університет, кафедра банківської справи; програма «Управління діяльністю банків на фінансовому ринку»", en: "Odesa National Economic University, Department of Banking; programme “Bank Management in Financial Markets”"}
   - k: {uk: "Статус", en: "Status"}
-    v: {uk: "Завершено (2026); статті за результатами готуються до публікації", en: "Completed (2026); articles based on the results are being prepared for publication"}
+    v: {uk: "Завершено (2026); статті за результатами готуються до публікації. Оновлено 11.12.2026: уточнено оцінки депозитної франшизи та ΔEVE, додано презентацію", en: "Completed (2026); articles based on the results are being prepared for publication. Updated 11 Dec 2026: refined estimates of the deposit franchise and ΔEVE, slides added"}
   - k: {uk: "Обсяг", en: "Scope"}
     v: {uk: "411 с.; 97 таблиць, 89 рисунків, 163 джерела, 36 додатків", en: "411 pp.; 97 tables, 89 figures, 163 references, 36 appendices"}
   - k: {uk: "Дані", en: "Data"}
@@ -63,6 +63,7 @@ findings:
     - "**Передача облікової ставки неповна й асиметрична.** Дохідність сертифікатів НБУ реагує майже повністю за місяць, вартість депозитів і дохідність активів — лише на близько 0,42 в. п. за 12 міс.; банки швидше знижують завищені ставки, ніж підвищують занижені (−0,162 проти −0,085). Запровадження тримісячних ДС підняло ставки строкових депозитів населення на 0,37–0,45 в. п."
     - "**Договірний і виявлений розриви мають протилежні знаки:** −13,62% проти +15,40% активів у серпні 2026 р.; додатний виявлений розрив мають 97% банків. Головна загроза для маржі — швидке зниження ставок: 1-й процентиль зміни річного чистого процентного доходу системи становить −16,8%."
     - "**Прихована вартість фондування:** за номінальної вартості депозитів 5,00% економічна становить 6,76%; надбавка 1,76 в. п. на 71% формується грошовим резервом на кореспондентському рахунку."
+    - "**Депозитна франшиза: велика, але менша, ніж здається.** Дохід франшизи за чотирма депозитними продуктами — 335,5 млрд грн на рік (серпень 2026 р.), але 42% з нього дають валютні депозити, порівняні з гривневою обліковою ставкою. Гривнева франшиза — 193,4 млрд грн, 63% ЧПД. Приріст ΔEVE на 12,6% капіталу за +200 б. п. — верхня межа: якщо дюрацію отримує лише стабільне ядро, приріст становить +4,2% для системи, а від'ємну ΔEVE мають 22–36 із 59 банків."
     - "**Ціна не керує структурою активів.** +1 в. п. відносної дохідності кредитів збільшує їхню частку лише на 0,16 в. п.; запас капіталу, більший на 10 в. п., передує зростанню частки кредитів на 3,0 в. п. за рік. Із кожної додаткової гривні депозитів з березня 2022 р. банки спрямовували в кредити 5 коп., в ОВДП 12 коп., у сертифікати НБУ 50 коп."
     - "**Ієрархія обмежень:** режимне (війна і монетарний режим) задає рівень кредитування, капітальне визначає, хто нарощує кредити, ціновий чинник діє третім. Із 16,6 в. п. падіння частки кредитів у 2022–2023 рр. відносна дохідність пояснює 0,8 в. п."
   en:
@@ -70,6 +71,7 @@ findings:
     - "**Policy rate pass-through is incomplete and asymmetric.** NBU CD yields respond almost fully within a month; the cost of deposits and asset yields move by about 0.42 pp over 12 months. Banks cut rates that are too high faster than they raise rates that are too low (−0.162 vs −0.085). Three-month CDs raised household term deposit rates by 0.37–0.45 pp."
     - "**The contractual and revealed gaps have opposite signs:** −13.62% vs +15.40% of assets in August 2026; 97% of banks have a positive revealed gap. The main risk to margins is rapid easing: the 1st percentile of the change in annual system NII is −16.8%."
     - "**Hidden cost of funding:** with a reported deposit cost of 5.00%, the economic cost is 6.76%; 71% of the 1.76 pp wedge comes from cash reserves in correspondent accounts."
+    - "**The deposit franchise is large, but smaller than it looks.** Franchise income on four deposit products is UAH 335.5 bn a year (August 2026), but 42% of it comes from FX deposits measured against the hryvnia policy rate. The hryvnia franchise is UAH 193.4 bn, 63% of NII. The +12.6% of capital EVE gain at +200 bp is an upper bound: if only the stable core gets the duration, the system gain is +4.2%, and 22–36 of 59 banks have a negative ΔEVE."
     - "**Prices do not steer the asset mix.** +1 pp of relative loan return raises the loan share by only 0.16 pp; 10 pp more capital headroom precedes a 3.0 pp rise in the loan share within a year. Of every additional hryvnia of deposits since March 2022, banks put 5 kopiykas into loans, 12 into OVDP and 50 into NBU CDs."
     - "**A hierarchy of constraints:** the regime constraint (war and monetary regime) sets the level of lending, capital determines which banks expand, and price comes third. Of the 16.6 pp fall in the loan share in 2022–2023, relative returns explain 0.8 pp."
 structure:
@@ -87,6 +89,11 @@ note:
   uk: "Код відтворює всі розрахунки з відкритих даних НБУ: запустіть `run_all_v6.R` (інструкція в `README.md` архіву). Код також доступний у репозиторії [github.com/Havrilukuriy2004/oneu-thesis](https://github.com/Havrilukuriy2004/oneu-thesis)."
   en: "The code reproduces every calculation from open NBU data: run `run_all_v6.R` (see `README.md` in the archive). The code is also on GitHub: [github.com/Havrilukuriy2004/oneu-thesis](https://github.com/Havrilukuriy2004/oneu-thesis)."
 groups:
+  - title: {uk: "Презентація", en: "Slides"}
+    desc: {uk: "Детальна презентація до захисту (181 слайд, Beamer 4:3): моделі з виведенням, приклади розрахунків, код, статистичні проблеми та їх розв'язання, окремий блок про депозитну франшизу.", en: "Detailed defence slides (181 slides, Beamer 4:3): models with derivations, worked examples, code, statistical problems and their solutions, and a separate block on the deposit franchise."}
+    items:
+      - {title: {uk: "Презентація українською (PDF)", en: "Slides in Ukrainian (PDF)"}, file: master/slides/Havryliuk_master_slides_UA.pdf}
+      - {title: {uk: "Презентація англійською (PDF)", en: "Slides in English (PDF)"}, file: master/slides/Havryliuk_master_slides_EN.pdf}
   - title: {uk: "Аналітична записка за результатами", en: "Research note based on the results"}
     items:
       - {title: {uk: "Аналітична записка: «Дешеві депозити: прихована вартість і прихований хедж»", en: "Research note: “Cheap deposits: a hidden cost and a hidden hedge” (Ukrainian)"}, file: club/notes/FMC_Funding_Note_UA.pdf}
