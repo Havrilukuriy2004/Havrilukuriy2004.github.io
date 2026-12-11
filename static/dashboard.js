@@ -15,6 +15,8 @@
       s_loans: "Кредити", s_ovdp: "ОВДП", s_cds: "Сертифікати НБУ", s_other: "Інші ліквідні активи",
       rr_ls: "Кредити до ДС (після ризику і капіталу)", rr_bs: "ОВДП до ДС", m_cds: "Маржа ДС над вартістю депозитів",
       gap_revealed: "Виявлений розрив", gap_contract: "Договірний розрив",
+      fr_uah_bn: "Франшиза: гривневі депозити", fr_fx_bn: "Франшиза: валютні депозити (умовно)", nii12_bn: "ЧПД, 12-міс. середнє",
+      kpi_fr: "Гривнева франшиза, % ЧПД",
       loans_bn: "Чисті кредити", ovdp_bn: "ОВДП", cd_bn: "Сертифікати НБУ", deposits_bn: "Кошти клієнтів",
       nim: "Чиста процентна маржа", y_iea: "Дохідність процентних активів", c_ibl: "Вартість процентних зобов'язань", y_loans: "Дохідність кредитів", cost_risk: "Вартість ризику",
       headroom: "Запас капіталу", state: "Державні", foreign: "Іноземні", private: "Приватні",
@@ -34,6 +36,8 @@
       s_loans: "Loans", s_ovdp: "OVDP", s_cds: "NBU CDs", s_other: "Other liquid assets",
       rr_ls: "Loans vs CDs (after risk and capital)", rr_bs: "OVDP vs CDs", m_cds: "CD margin over cost of deposits",
       gap_revealed: "Revealed gap", gap_contract: "Contractual gap",
+      fr_uah_bn: "Franchise: hryvnia deposits", fr_fx_bn: "Franchise: FX deposits (notional)", nii12_bn: "NII, 12-month average",
+      kpi_fr: "Hryvnia franchise, % of NII",
       loans_bn: "Net loans", ovdp_bn: "OVDP", cd_bn: "NBU CDs", deposits_bn: "Customer funds",
       nim: "Net interest margin", y_iea: "Yield on interest-earning assets", c_ibl: "Cost of interest-bearing liabilities", y_loans: "Loan yield", cost_risk: "Cost of risk",
       headroom: "Capital headroom", state: "State-owned", foreign: "Foreign", private: "Private",
@@ -54,6 +58,7 @@
     { id: "ch-alloc", series: ["s_loans", "s_ovdp", "s_cds", "s_other"], unit: "pct", stack: true },
     { id: "ch-relret", series: ["rr_ls", "rr_bs", "m_cds"], unit: "pp", zero: true },
     { id: "ch-gaps", series: ["gap_revealed", "gap_contract"], unit: "pct", zero: true },
+    { id: "ch-franchise", series: ["fr_uah_bn", "fr_fx_bn", "nii12_bn"], unit: "bn", zero: true },
     { id: "ch-volumes", series: ["deposits_bn", "loans_bn", "ovdp_bn", "cd_bn"], unit: "bn" },
     { id: "ch-margin", series: ["y_iea", "y_loans", "nim", "c_ibl", "cost_risk"], unit: "pct" },
     { id: "ch-expect", series: ["cpi", "infl_exp_hh", "infl_exp_an", "real_policy"], unit: "pct", zero: true }
@@ -107,7 +112,7 @@
 
   function kpis() {
     var box = document.getElementById("kpis"); if (!box) return;
-    var items = [["kpi_policy", "policy", "%"], ["kpi_cod", "cod", "%"], ["kpi_econ", "cost_econ", "%"], ["kpi_gap", "gap_revealed", ""], ["kpi_loans", "s_loans", "%"], ["kpi_mcds", "m_cds", " " + L.pp]];
+    var items = [["kpi_policy", "policy", "%"], ["kpi_cod", "cod", "%"], ["kpi_econ", "cost_econ", "%"], ["kpi_gap", "gap_revealed", ""], ["kpi_loans", "s_loans", "%"], ["kpi_mcds", "m_cds", " " + L.pp], ["kpi_fr", "fr_uah_nii", "%"]];
     var lv = lastVal(SYS.cod), m = SYS.month[lv[1]];
     var html = items.map(function (it) {
       var v = lastVal(SYS[it[1]])[0];

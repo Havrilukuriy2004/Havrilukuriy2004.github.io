@@ -111,7 +111,7 @@ groups:
       - {title: {uk: "Інструмент 19 (англійська версія)", en: "Tool 19: borrower class under Regulation No. 351 and credit risk"}, file: master/excel/Borrower_Class_Credit_Risk_Tool_EN.xlsx}
   - title: {uk: "Дані", en: "Data"}
     items:
-      - {title: {uk: "Місячні показники банківської системи, 2018–2026 (53 змінні)", en: "Monthly banking system indicators, 2018–2026 (53 variables)"}, file: master/data/system_monthly.csv}
+      - {title: {uk: "Місячні показники банківської системи, 2018–2026 (57 змінних, з доходом депозитної франшизи)", en: "Monthly banking system indicators, 2018–2026 (57 variables, incl. deposit franchise income)"}, file: master/data/system_monthly.csv}
       - {title: {uk: "Панель банків: структура активів, дохідності, запас капіталу (6 297 банко-місяців)", en: "Bank panel: asset structure, yields, capital headroom (6,297 bank-months)"}, file: master/data/banks_panel.csv}
       - {title: {uk: "Словник змінних", en: "Data dictionary (Ukrainian)"}, file: master/data/data_dictionary_uk.csv}
       - {title: {uk: "Пакет для gretl: дані, скрипти, результати і графіки", en: "gretl package: data, scripts, outputs and charts"}, file: master/data/gretl_package.zip}

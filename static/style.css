@@ -205,7 +205,7 @@ figcaption { font-size: 13.5px; color: var(--muted); margin-top: 6px; }
 #range button { font: inherit; font-size: 13px; background: #fff; border: 0; border-right: 1px solid var(--rule); padding: 5px 12px; cursor: pointer; color: var(--text); }
 #range button:last-child { border-right: 0; }
 #range button.on { background: var(--text); color: #fff; }
-.kpis { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 14px 0 8px; }
+.kpis { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 14px 0 8px; }
 .kpi { padding: 12px 10px; border-right: 1px solid var(--light-rule); }
 .kpi:last-child { border-right: 0; }
 .kpi-v { font-size: 22px; font-weight: bold; }
@@ -219,7 +219,7 @@ figcaption { font-size: 13.5px; color: var(--muted); margin-top: 6px; }
 main.wide { max-width: 1120px; }
 @media (max-width: 860px) {
   .dash-grid { grid-template-columns: 1fr; }
-  .kpis { grid-template-columns: repeat(3, 1fr); }
+  .kpis { grid-template-columns: repeat(2, 1fr); }
   .toc { columns: 1; }
   .masthead .lang { position: static; margin-bottom: 6px; text-align: right; }
 }

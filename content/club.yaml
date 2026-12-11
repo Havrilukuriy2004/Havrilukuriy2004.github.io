@@ -53,7 +53,7 @@ notes:
       - {label: {uk: "Записка (UA)", en: "Note (UA)"}, file: club/notes/FMC_Energy_Note_UA.pdf}
       - {label: {uk: "Note (EN)", en: "Note (EN)"}, file: club/notes/FMC_Energy_Note_EN.pdf}
       - {label: {uk: "Повний звіт (EN)", en: "Full report"}, file: club/notes/Energy_Prices_EM_DM_Full_Report.pdf}
-  - date: {uk: "листопад 2026", en: "November 2026"}
+  - date: {uk: "листопад 2026, оновлено в грудні", en: "November 2026, updated December"}
     title: {uk: "Дешеві депозити: прихована вартість і прихований хедж", en: "Cheap deposits: a hidden cost and a hidden hedge"}
     desc: {uk: "Економічна вартість депозитів, виявлений розрив переоцінювання і ризик для маржі банків від зниження ставок.", en: "The economic cost of deposits, the revealed repricing gap and the risk to bank margins from rate cuts."}
     post: master-hidden-cost

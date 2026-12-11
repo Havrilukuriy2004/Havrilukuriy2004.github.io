@@ -793,6 +793,7 @@ def build_analytics(lang):
 <h2 id="tools">{e(ctx.t(a['tools_title']))}</h2>
 {md(ctx.t(a['tools_intro']), ctx)}
 <div class="cards">{''.join(tools)}</div>
+{('<h2 id="notes">' + e(ctx.t(a['notes_title'])) + '</h2>' + groups_html(a['notes_groups'], ctx)) if a.get('notes_groups') else ''}
 <h2 id="data">{e(ctx.t(a['data_title']))}</h2>
 {groups_html(a['data_groups'], ctx)}
 """

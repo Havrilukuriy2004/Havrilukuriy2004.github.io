@@ -2,11 +2,11 @@ intro:
   uk: |
     Робочі інструменти, що виросли з моїх досліджень. Два інтерактивні застосунки: банківський, про інвестиційну
     діяльність банків, і ринковий, про індекс українських публічних компаній ULCI. Також тут ключові індикатори
-    банківської системи, Excel-моделі для аналізу банку чи компанії та відкриті набори даних.
+    банківської системи, Excel-моделі для аналізу банку чи компанії, аналітичні записки та відкриті набори даних.
   en: |
     Working tools that grew out of my research. Two interactive apps, one on the investment activity of banks and one on
     ULCI, an index of Ukrainian listed companies, plus key banking system indicators, Excel models for analysing a bank
-    or a company, and open datasets.
+    or a company, research notes, and open datasets.
 dashboards:
   - id: banks
     page: analytics/banks.html
@@ -58,6 +58,9 @@ charts:
   - id: ch-gaps
     title: {uk: "Розриви переоцінювання (12 міс.)", en: "Repricing gaps (12 months)"}
     desc: {uk: "Виявлений і договірний розриви на 1 в. п. зміни облікової ставки (% активів).", en: "Revealed and contractual gaps per 1 pp change in the policy rate (% of assets)."}
+  - id: ch-franchise
+    title: {uk: "Депозитна франшиза і ЧПД", en: "Deposit franchise and NII"}
+    desc: {uk: "Дохід франшизи (облікова ставка мінус ставка продукту, помножена на залишок) за гривневими і валютними депозитами та ЧПД системи (млрд грн на рік). Валютна частина умовна: її порівняно з гривневою ставкою.", en: "Franchise income (policy rate minus product rate, times balance) on hryvnia and FX deposits, and system NII (UAH bn a year). The FX part is notional: it is measured against the hryvnia rate."}
   - id: ch-volumes
     title: {uk: "Обсяги балансу", en: "Balance sheet volumes"}
     desc: {uk: "Кошти клієнтів, чисті кредити, ОВДП і сертифікати НБУ (млрд грн).", en: "Customer funds, net loans, OVDP and NBU CDs (UAH bn)."}
@@ -119,11 +122,18 @@ tools:
       en: "A Python app for analysing the investment holdings and investment income of a bank, a group or the whole system from NBU OpenData (banksfinrep): portfolio structure, a result waterfall, bank positioning and Excel export. Run with `streamlit run app.py` (interface in Ukrainian)."
     files:
       - {label: {uk: "Код застосунку", en: "App code"}, file: analytics/nbu_streamlit_investment_dashboard_ua.zip}
+notes_title: {uk: "Аналітичні записки", en: "Research notes"}
+notes_groups:
+  - title: {uk: "«Дешеві депозити: прихована ціна і прихований захист» (оновлено в грудні 2026 року)", en: "“Cheap deposits: a hidden cost and a hidden hedge” (updated December 2026)"}
+    desc: {uk: "Три сторінки про економічну вартість депозитів з урахуванням резервів, виявлений розрив переоцінювання і депозитну франшизу як хедж процентного ризику. Оновлення: оцінки ΔEVE з урахуванням стабільного ядра коштів на вимогу і гривневий дохід франшизи.", en: "Three pages on the economic cost of deposits including reserves, the revealed repricing gap and the deposit franchise as an interest rate hedge. Update: ΔEVE estimates that account for the stable core of demand funds, and hryvnia franchise income."}
+    items:
+      - {title: {uk: "Аналітична записка (українською)", en: "Research note (Ukrainian)"}, file: club/notes/FMC_Funding_Note_UA.pdf}
+      - {title: {uk: "Research note (англійською)", en: "Research note (English)"}, file: club/notes/FMC_Funding_Note_EN.pdf}
 data_title: {uk: "Відкриті набори даних", en: "Open datasets"}
 data_groups:
   - title: {uk: "Дані дашборду", en: "Dashboard data"}
     items:
-      - {title: {uk: "Місячні показники банківської системи, 2018–2026", en: "Monthly banking system indicators, 2018–2026"}, file: master/data/system_monthly.csv}
+      - {title: {uk: "Місячні показники банківської системи, 2018–2026 (57 змінних, з доходом депозитної франшизи)", en: "Monthly banking system indicators, 2018–2026 (57 variables, incl. deposit franchise income)"}, file: master/data/system_monthly.csv}
       - {title: {uk: "Панель банків, 2018–2026", en: "Bank panel, 2018–2026"}, file: master/data/banks_panel.csv}
       - {title: {uk: "Словник змінних", en: "Variable dictionary (Ukrainian)"}, file: master/data/data_dictionary_uk.csv}
       - {title: {uk: "Вітрини даних НБУ (Parquet)", en: "NBU data marts (Parquet)"}, file: master/database/nbu_thesis_marts_v6_parquet.zip}
