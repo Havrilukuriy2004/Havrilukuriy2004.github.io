@@ -86,8 +86,8 @@ tools:
   - tag: {uk: "Інструмент 12", en: "Tool 12"}
     title: {uk: "Процентний ризик балансу і прихована вартість фондування", en: "Balance sheet interest rate risk and hidden cost of funding"}
     desc:
-      uk: "Профіль банку: договірний і виявлений розрив переоцінювання, економічна вартість депозитів з урахуванням резервних вимог, порівняння банків, динаміка за 60 місяців, трансмісія облікової ставки. Припущення (нормативи резервування, β, λ, дюрації) можна редагувати."
-      en: "Bank profile: contractual and revealed repricing gaps, economic cost of deposits including reserve requirements, bank comparison, 60-month dynamics and policy rate transmission. Assumptions (reserve ratios, β, λ, durations) are editable."
+      uk: "Профіль банку: договірний і виявлений розрив переоцінювання, економічна вартість депозитів з урахуванням резервних вимог, порівняння банків, динаміка за 60 місяців, трансмісія облікової ставки. Припущення (нормативи резервування, β, λ, дюрації) можна редагувати. Оновлено 11.12.2026: перемикач для ΔEVE — поведінкова дюрація на весь залишок коштів на вимогу, лише на ядро системи або лише на ядро банку; дохід депозитної франшизи банку в гривні й валюті."
+      en: "Bank profile: contractual and revealed repricing gaps, economic cost of deposits including reserve requirements, bank comparison, 60-month dynamics and policy rate transmission. Assumptions (reserve ratios, β, λ, durations) are editable. Updated 11 Dec 2026: a ΔEVE switch that applies the behavioural duration to the whole demand balance, to the system core only or to the bank core only, and the bank's deposit franchise income in hryvnia and FX."
     files:
       - {label: "UA", file: master/excel/Bank_Repricing_Funding_Tool_UA.xlsx}
       - {label: "EN", file: master/excel/Bank_Repricing_Funding_Tool_EN.xlsx}
