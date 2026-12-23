@@ -129,7 +129,7 @@ Table: Distribution of bank sensitivities, August 2026
 | ΔNII contractual, % of NII | −4.83 | −1.47 | 1.70 |
 | ΔNII behavioural, % of NII | 0.47 | 2.47 | 7.89 |
 | ΔEVE contractual, % of capital | −19.40 | −8.30 | −0.64 |
-| ΔEVE behavioural, % of capital | −1.48 | 9.62 | 20.89 |
+| ΔEVE behavioural, % of capital | −2.37 | 8.72 | 22.86 |
 
 State-owned banks, which hold half of system assets, have the most negative contractual gap (−20.6%) because they have
 the most demand funds. Their revealed gap is +14.3%, close to the other groups.
@@ -157,15 +157,28 @@ Table: Contributions of main items to the annual change in NII at +100 bp, Augus
 
 The long-run gap, measured at the horizon at which deposit rates eventually catch up with the key rate, is negative at
 about −11.9% of assets. The positive revealed gap therefore rests on the **slow repricing of deposits, that is on the
-deposit franchise**, and not on long-dated assets.
+deposit franchise**, and not on long-dated assets. The negative long-run gap comes almost entirely from PrivatBank: with
+the all-bank average long-run coefficients applied to it, the gap is +7.1%.
 
 ## Economic value of equity
 
 For EVE the key assumption is the maturity at which demand funds are effectively raised. On a contractual basis their
 duration is zero. The behavioural approach gives them the effective duration of the deposit franchise,
 $D(i) = 1/(i+\delta) - \beta(i)/\bigl(r(i)+\delta\bigr)$, where $\delta = 20\%$ is annual run-off, $\beta(i)$ is
-pass-through and $r(i)$ is the product rate. At a 15.5% policy rate this is about 2.8 years for household funds and
-2.4 years for corporate funds. The change in EVE under a shock $\Delta y$ is the difference in present values of cash
+pass-through and $r(i)$ is the product rate. At a 15.5% policy rate this is about 2.8 years for hryvnia household
+funds and 2.5 years for corporate funds. Duration is a *relative* change in value, so it must be multiplied by the
+present value of the balance and not by its face value:
+
+\begin{equation}
+P \;=\; \frac{r(i)+\delta}{i+\delta} ,
+\qquad
+\Delta \mathrm{EVE}^{\text{dem}} \;=\; \Delta i \sum_{p,c} P_{p,c}\, D_{p,c}\, L_{p,c} ,
+\label{eq:pvdem}
+\end{equation}
+
+where $p$ is the customer group and $c$ the currency. A hryvnia of household demand funds costs the bank only
+$P = 0.59$ hryvnias in present value, so its sensitivity is $0.59 \cdot 2.82 = 1.66$ years. Foreign-currency funds are
+discounted at the FX interbank rate of 2.06% and not at the hryvnia policy rate. The change in EVE under a shock $\Delta y$ is the difference in present values of cash
 flows.
 
 \begin{equation}
@@ -180,39 +193,65 @@ Table: Comparison of system ΔEVE at +200 bp, August 2026
 
 | Measure | Contractual | Behavioural |
 |---|---:|---:|
-| ΔEVE, % of book capital | −12.19 | 12.56 |
+| ΔEVE, % of book capital | −12.19 | 11.77 |
 | ΔNII, % of annual NII at +100 bp | −2.60 | 1.80 |
 | Banks with negative ΔEVE | 56 | 9 |
 | Banks losing more than 15% of Tier 1 | 17 | 0 |
 
 At +200 bp the contractual approach shows a loss of **12.2%** of capital and 17 banks beyond the Basel IRRBB outlier
-threshold of 15% of Tier 1. The behavioural approach shows an EVE **gain** of 12.6% and no bank beyond the threshold.
+threshold of 15% of Tier 1. The behavioural approach shows an EVE **gain** of 11.8% and no bank beyond the threshold.
 Negative ΔEVE appears at 56 banks on the contractual basis and at only 9 on the behavioural basis.
 
-### How much the result depends on the stable core (updated December 2026)
+### How much the result depends on the stable core (updated 23 December 2026)
 
 In the thesis calculation the behavioural duration is applied to the **whole** demand balance. The stable core from
 [post 5]({{site}}/posts/master-ou-montecarlo.html) (87% of household and 49% of corporate funds for the system) does not
-enter this step. So +12.6% of capital is an **upper bound**. If only the core gets the duration and the rest of demand
+enter this step. So +11.8% of capital is an **upper bound**. If only the core gets the duration and the rest of demand
 funds stays overnight, the result is noticeably smaller.
 
-{{img master/figures/en/franchise_FR4.png | System ΔEVE under +200 bp depending on which part of demand funds gets the behavioural duration, August 2026, % of capital | Source: author's calculations based on NBU data; the stable-share and core variants are the author's recalculation after the thesis was completed.}}
+{{img master/figures/en/franchise_FR4.png | System ΔEVE under +200 bp depending on which part of demand funds gets the behavioural duration, August 2026, % of capital | Source: author's calculations based on NBU data; annual run-off of demand funds is 20%.}}
 
 Table: ΔEVE at +200 bp under different assumptions on demand funds, August 2026
 
 | Variant | Share with duration, households / firms | System ΔEVE, % of capital | Banks with negative ΔEVE | Banks losing more than 15% of Tier 1 |
 |---|---:|---:|---:|---:|
 | Contractual | 0% / 0% | −12.2 | 56 | 17 |
-| Behavioural, whole balance (as in the thesis) | 100% / 100% | +12.6 | 9 | 0 |
-| System stable share only | 87% / 73% | +7.4 | 12 | 0 |
-| System core | 87% / 49% | +4.2 | 22 | 1 |
-| Bank-level cores | 85% / 37% (weighted) | +2.5 | 36 | 3 |
+| Behavioural, whole balance (as in the thesis) | 100% / 100% | +11.8 | 9 | 0 |
+| System stable share only | 87% / 73% | +6.6 | 14 | 0 |
+| System core | 87% / 49% | +3.4 | 21 | 1 |
+| Bank-level cores | 85% / 37% (weighted) | +1.6 | 36 | 3 |
 
-For the system the sign is robust: for every core variant and run-off up to 30% a year, ΔEVE under rising rates is
-non-negative (from +0.7% to +10.4% of capital with the system core for $\delta$ from 30% to 10%). For individual banks
-the picture differs. A single bank's stable share is far below the system's (median 35% for households and 22% for
+With the system's own core, ΔEVE under rising rates is non-negative (from +0.1% to +9.7% of capital for $\delta$ from
+30% to 10%). With bank-level cores and 30% annual run-off, however, the system loses 1.3% of capital. For individual
+banks the picture is weaker still. A single bank's stable share is far below the system's (median 35% for households and 22% for
 firms), and with bank-level cores 36 of 59 banks have a negative ΔEVE. The conclusion that the system gains from higher
-rates holds; the conclusion that no bank carries EVE risk does not.
+rates holds for moderate run-off; the conclusion that no bank carries EVE risk does not.
+
+### Six scenarios and embedded options
+
+The sign also depends on the direction of the shock. Across the six Basel scenarios the largest contractual loss comes
+from a parallel rise in rates (−12.6% of capital), while the largest behavioural loss comes from a parallel **fall**
+(−12.6% of capital, or 18.7% of Tier 1), when 23 banks exceed the 15% threshold.
+
+Table: ΔEVE under the six Basel scenarios, illustrative shocks of 200, 300 and 150 bp, August 2026
+
+| Scenario | Contractual, % of capital | Behavioural, % of capital | Behavioural, % of Tier 1 | Banks above 15% of Tier 1, contractual / behavioural | Upper bound of option effect, % of capital |
+|---|---:|---:|---:|---:|---:|
+| Parallel up | −12.63 | 9.69 | 14.38 | 18 / 0 | −1.69 |
+| Parallel down | 13.23 | −12.62 | −18.74 | 0 / 23 | −1.55 |
+| Steepener | 3.50 | 9.17 | 13.61 | 0 / 0 | −0.19 |
+| Flattener | −6.33 | −7.27 | −10.79 | 3 / 6 | 0.06 |
+| Short rates up | −10.91 | −1.91 | −2.84 | 14 / 2 | −0.99 |
+| Short rates down | 11.30 | 2.02 | 3.00 | 0 / 2 | −1.00 |
+
+Cash flows are repriced in full here, so the parallel-up result differs from the duration approximation above. Borrowers'
+right to prepay and depositors' right to withdraw term deposits early are not included, because open data contain no
+contracts. Basel Committee multipliers put the upper bound of their effect at −1.7% of capital for a 200 bp rise and
+−1.5% for a fall.
+
+**What changed on 23 December.** The earlier version multiplied duration by the face value of the balance and discounted
+foreign-currency funds at the hryvnia rate. The gain was then 12.6% for the whole balance, 4.2% with the system core and
+2.5% with bank cores.
 
 ## Scenarios: the main threat is falling rates
 
@@ -241,7 +280,7 @@ funds are already close to zero and barely fall further. The franchise is a hedg
 ## A test on actual data
 
 In a regression of the realised 12-month change in a bank's net interest margin on both gaps, the coefficient on the
-revealed gap is **0.77** (standard error 0.11), while the coefficient on the contractual gap is −0.14 and insignificant.
+revealed gap is **0.80** (standard error 0.12), while the coefficient on the contractual gap is −0.14 and insignificant.
 On a short hold-out sample (517 observations) neither gap is significant, so the advantage of the revealed gap is for now
 **explanatory rather than predictive**.
 

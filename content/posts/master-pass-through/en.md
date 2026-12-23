@@ -205,8 +205,9 @@ Table: Quasi-experiments with NBU CD rules, household term deposit rates and cos
 
 {{chart cd_reform_event | Household term deposit rate around NBU CD reforms, event-study estimates, pp | Source: author's calculations based on NBU data.}}
 
-Introducing three-month CDs raised household term deposit rates by **0.45 pp** at more exposed banks ($p = 0.037$, 0.37
-to 0.45 pp in alternative specifications). Cutting the term share in the limit from 70% to 35% in September 2023
+Introducing three-month CDs raised household term deposit rates by **0.45 pp** per standard deviation of bank
+exposure ($p = 0.037$; 0.36 to 0.45 pp with bank trends and other controls). Its significance is borderline: bootstrap and
+permutation tests give $p$ of 0.05 to 0.06. Cutting the term share in the limit from 70% to 35% in September 2023
 lowered the cost of deposits by 1.06 pp. Term deposit volumes did not change significantly. The reforms repriced the
 existing book rather than attracting new funds.
 
