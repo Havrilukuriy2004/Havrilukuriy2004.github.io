@@ -46,7 +46,7 @@ system_monthly.gdt;phase;Фаза монетарного циклу (1 жорс�
 system_monthly.gdt;gap_revealed;Виявлений 12-міс. розрив переоцінювання, % активів
 system_monthly.gdt;gap_contract;Договірний 12-міс. розрив переоцінювання, % активів
 system_monthly.gdt;cost_econ;Економічна вартість депозитів (з резервами і ФГВФО), %
-system_monthly.gdt;wedge;Прихована вартість фондування (клин), в. п.
+system_monthly.gdt;wedge;Прихована вартість фондування (спред між економічною та звітною вартістю), в. п.
 system_monthly.gdt;sfc;Порогова дохідність вільних коштів (SFC), %
 system_monthly.gdt;real_policy;Реальна облікова ставка ex ante, %
 system_monthly.gdt;spread_cd_cod;Ставка ДС мінус вартість депозитів, в. п.

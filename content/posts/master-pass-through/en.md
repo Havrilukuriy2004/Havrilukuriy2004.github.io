@@ -88,10 +88,10 @@ As a result **the cost of deposits and the yield on interest-earning assets move
 after a year**, but with different dynamics, and the net interest margin rises 0.19 pp for each 1 pp hike. Deposits
 reach half of their maximum response in 4 months, corporate loans in 8 and household loans in 11.
 
-## Asymmetry: rockets and feathers in reverse
+## Asymmetric pass-through: hikes and cuts
 
 To test whether banks respond equally to hikes and cuts, the shock is split into positive and negative parts,
-$\co{\Delta\rkey_t} = \co{\Delta\rkey_t^{+}} + \cb{\Delta\rkey_t^{-}}$, and equation \eqref{eq:lp} is estimated with two
+$\Delta\rkey_t = \co{(\Delta\rkey_t)^{+}} + \cb{(\Delta\rkey_t)^{-}}$, and equation \eqref{eq:lp} is estimated with two
 coefficients, $\beta^{h+}$ and $\beta^{h-}$.
 
 {{chart lp_asym | Cumulative pass-through to the cost of deposits, key rate hikes and cuts separately | Source: author's calculations based on NBU data.}}
@@ -125,8 +125,8 @@ $u_{i,t}$ is the deviation of the rate from its long-run level $\theta\,\rkey_t 
 are its positive and negative parts. For the cost of deposits $\co{\varphi^{+}} = -0.162$ against
 $\cb{\varphi^{-}} = -0.085$ a month, and the difference is significant ($p = 0.006$). **Banks cut rates that are too
 high faster than they raise rates that are too low.** A rate 1 pp above equilibrium falls by 0.16 pp within a month,
-while a rate 1 pp below rises by only 0.09 pp. This is the mirror image of the classic rockets and feathers effect. On
-deposits a bank prefers rates to fall fast and rise slowly.
+while a rate 1 pp below rises by only 0.09 pp. The direction is the opposite of the “rockets and feathers” pattern described
+for retail prices, which rise fast and fall slowly. Deposit rates fall fast and rise slowly, which supports bank margins.
 
 {{img master/figures/en/S22_P8b_rockets_feathers.png | Error correction speed for upward and downward deviations | Source: author's calculations based on NBU data.}}
 

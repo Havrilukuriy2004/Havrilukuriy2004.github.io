@@ -198,7 +198,7 @@ UAH 0.18 billion, and raising it by 0.10 lowers VaR-99 by UAH 0.15 billion. Vola
 therefore **structural** rather than merely about volatility, and the main channel is reputational and regulatory shocks
 that shift the long-run deposit level.
 
-## Conclusions
+## Summary and recommendations
 
 ESG risks are an integral part of a bank's risk profile rather than only a reputational issue. They can be formalised in
 stress testing and **translate directly into larger liquidity losses**, so liquidity buffers should be calibrated with

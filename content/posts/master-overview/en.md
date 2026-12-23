@@ -135,7 +135,7 @@ Table: Concepts of the cost of funding used in the thesis
    ([post 8]({{site}}/posts/master-allocation.html)).
 8. **Capital is the main constraint on credit expansion**, and it is a supply constraint. The effect holds with demand
    controls, within the same industry and in firm-level data ([post 9]({{site}}/posts/master-capital.html)).
-9. **Policy tools differ in cost.** Narrowing the rate corridor increases lending, but each additional hryvnia of loans
+9. **Regulatory tools differ in cost.** Narrowing the rate corridor increases lending, but each additional hryvnia of loans
    costs banks about 1.4 hryvnias of NII ([post 10]({{site}}/posts/master-scenarios.html)).
 
 ## A hierarchy of constraints
@@ -185,7 +185,7 @@ The posts follow the chapters of the thesis and build on one another.
 | 7 | [Relative return on loans]({{site}}/posts/master-relative-returns.html) | 3.1 |
 | 8 | [Asset allocation and the marginal hryvnia]({{site}}/posts/master-allocation.html) | 3.2 |
 | 9 | [The capital constraint]({{site}}/posts/master-capital.html) | 3.2 |
-| 10 | [Scenarios and policy tools]({{site}}/posts/master-scenarios.html) | 3.3 and conclusions |
+| 10 | [Scenarios and recommendations for the regulator]({{site}}/posts/master-scenarios.html) | 3.3 and conclusions |
 
 All calculations can be reproduced from open data. Code, data marts and result tables are on the
 [project page]({{site}}/research/master.html), and working Excel models based on the thesis are on the

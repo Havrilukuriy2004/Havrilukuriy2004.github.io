@@ -232,6 +232,6 @@ month, shows no pre-trends and has a zero placebo. Because of it, businesses mis
 year, most of all in trade, manufacturing and agriculture. Tighter capital requirements in 2027 make this mechanism even
 more important.
 
-How these findings translate into the effectiveness of different policy tools is covered in the final post of the
-series, [“Scenarios and policy tools”]({{site}}/posts/master-scenarios.html). A firm's borrower class under Regulation
+Recommendations for the regulator based on these findings are in the final post of the series,
+[“Scenarios and recommendations”]({{site}}/posts/master-scenarios.html). A firm's borrower class under Regulation
 No. 351 can be computed from its financial statements in [Tool 19]({{site}}/analytics.html#tools).

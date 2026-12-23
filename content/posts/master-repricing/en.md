@@ -284,15 +284,14 @@ revealed gap is **0.80** (standard error 0.12), while the coefficient on the con
 On a short hold-out sample (517 observations) neither gap is significant, so the advantage of the revealed gap is for now
 **explanatory rather than predictive**.
 
-## What it means for banks, the regulator and theory
+## Recommendations for banks and the regulator
 
-The contractual gap systematically gets the sign of the interest rate position wrong. Banks should assess interest rate
-risk in the banking book with the revealed gap and in **two-sided** scenarios, paying particular attention to fast
-easing.
+**Banks** should assess interest rate risk in the banking book with the revealed gap and in **two-sided** scenarios, paying
+particular attention to fast cuts, because the contractual gap systematically gets the sign of the position wrong.
 
-For the NBU it matters that the banking system as a whole gains from tight policy and loses from easing. In the next
-easing cycle margin pressure will be noticeable, especially at banks with a large share of demand funds and short
-assets.
+**The regulator** should supplement the contractual gap with behavioural estimates and assess both higher and
+lower rates. The banking system as a whole gains from a higher key rate and loses from a lower one, so in the next easing
+cycle margin pressure will be noticeable, especially at banks with a large share of demand funds and short assets.
 
 The Ukrainian data support the deposit franchise logic of Drechsler, Savov and Schnabl, in which slow deposit rates are
 a natural hedge. At the same time a low beta alone does not guarantee protection when rates fall.

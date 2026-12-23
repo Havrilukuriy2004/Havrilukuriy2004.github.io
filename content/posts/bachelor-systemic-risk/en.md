@@ -246,7 +246,7 @@ $\co{L^{\mathrm{NIG}}}$ is a Lévy process with NIG increments, whose tails are 
 The idea later grew into the [ESG deposit stress test]({{site}}/posts/esg-raiffeisen-ou.html) and the stochastic model of
 the stable core of demand deposits in the [master's thesis]({{site}}/posts/master-ou-montecarlo.html).
 
-## Implications for regulation
+## Recommendations for the regulator
 
 1. Macroprudential policy should be **institutionally coordinated** with monetary policy, with that coordination set in
    law.

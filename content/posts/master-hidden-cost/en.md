@@ -195,7 +195,7 @@ deposits, the easiest way to profit from that cheapness is a CD rather than a lo
 can change it is covered in [“Relative return on loans”]({{site}}/posts/master-relative-returns.html) and
 [“Asset allocation”]({{site}}/posts/master-allocation.html).
 
-## What it means for banks and the regulator
+## Recommendations for banks and the regulator
 
 For transfer pricing, banks should use the economic rather than the reported cost of funding and take the NBU CD rate
 as the base transfer price. For the regulator, reserve requirements change the cost of funding, the demand for OVDP and

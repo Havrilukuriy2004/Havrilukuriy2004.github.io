@@ -1,9 +1,9 @@
 ---
-title: "What can change how banks allocate funds: scenarios, the rate corridor, capital buffers and policy conclusions"
+title: "What can change how banks allocate funds: scenarios, the rate corridor, capital buffers and recommendations for the regulator"
 date: 2026-11-13
 order: 10
 section: master
-summary: "How banks' portfolio mix responds to changes in the key rate, a narrower corridor, OVDP yields, the cost of risk and the 2027 capital buffers. How much credit banks can extend with the capital they have, where the margin and risk efficient frontier lies, and what follows for banks and the NBU."
+summary: "How banks' portfolio mix responds to changes in the key rate, a narrower corridor, OVDP yields, the cost of risk and the 2027 capital buffers. How much credit banks can extend with the capital they have, where the margin and risk efficient frontier lies, and what this recommends to banks and the regulator."
 ---
 
 If the portfolio mix responds weakly to price and strongly to capital, **which tools can actually increase lending, and
@@ -51,7 +51,7 @@ Table: Alternative scenarios, change in the system portfolio mix and NII
 
 {{img master/figures/en/S3_F17_counterfactual.png | Scenario change in the system portfolio mix, pp | Source: author's calculations based on NBU data.}}
 
-The main conclusions are as follows.
+The main results are as follows.
 
 - **A 300 bp key rate cut** (A) raises the loan share by only 0.18 pp (about UAH 6.7 billion), and the effect is
   insignificant. CDs shrink by UAH 24 billion and OVDP grow by UAH 19 billion, so liquidity moves between risk-free
@@ -200,7 +200,7 @@ Table: Comparison of tools affecting bank resource allocation
 | Cost of risk +200 bp | −UAH 10.8 bn (−0.28 pp), significant | OVDP +21.1 bn | NII after risk −8.5% | Immediate |
 | 2027 capital buffers | Achievable growth (30% target, 5% losses) 10.2% instead of 19.8% | No direct effect | No direct effect on income | Over 1 to 3 years of credit growth |
 
-## Conclusions for banks
+## Recommendations for banks
 
 1. Use the **economic** rather than the reported cost of funds for transfer pricing. The NBU CD yield is the natural base
    transfer rate.
@@ -209,16 +209,16 @@ Table: Comparison of tools affecting bank resource allocation
 3. Plan credit growth from **capital**, not from deposits. With the 2027 buffers and normal losses, achievable growth is
    about 10% a year.
 
-## Conclusions for the NBU
+## Recommendations for the regulator
 
-1. **Price tools do not stimulate lending.** The key rate and the corridor mainly reallocate liquidity between OVDP and
+1. **Do not rely on the key rate and the corridor to stimulate lending.** They mainly reallocate liquidity between OVDP and
    CDs, and each additional hryvnia of loans through the corridor costs about 1.4 hryvnias of NII.
-2. **Capital is the key variable.** The 2027 buffers should be assessed together with their effect on lending capacity.
-   With 5% losses they almost halve achievable loan growth.
-3. **Risk matters more than price.** A 200 bp rise in the cost of risk cuts lending more than any realistic rate change
-   increases it. Tools that lower credit risk, such as guarantees, war risk insurance and better borrower information,
-   have greater potential.
-4. **Reserve requirements have three dimensions**, the cost of funds, demand for OVDP and the NBU's interest expense.
+2. **Align the timetable of the capital buffers with the recovery of lending.** With 5% losses the 2027 buffers almost halve
+   achievable loan growth, so their effect on lending capacity should be assessed in advance.
+3. **Give priority to tools that lower credit risk**, such as guarantees, war risk insurance and better borrower
+   information. A 200 bp rise in the cost of risk cuts lending more than any realistic rate change increases it.
+4. **Assess reserve requirements by three effects at once**: banks' cost of funds, demand for OVDP and the NBU's interest
+   expense.
 
 This concludes the series on my master's thesis. Full navigation is in the [first post]({{site}}/posts/master-overview.html),
 data, code, the database and all result tables are on the [project page]({{site}}/research/master.html), and working Excel
